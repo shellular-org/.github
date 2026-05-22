@@ -1,17 +1,15 @@
 # Shellular
 
-Your entire dev environment on your phone.
-
-<img src="../img/shellular-diagram.png" style="border-radius: 36px; max-width: 520px;"/>
-
-You don't move your workflow to your phone. You bring your existing machine as-is — desktop, laptop, Mac Mini, whatever, and access it from iOS, Android, or the web.
+Use your dev environment and agents from your phone.
 
 ## Download now
 
 <a href="https://apps.apple.com/app/shellular/id6761985327"><img src="../img/badge-app-store.svg" alt="Download on the App Store" height="40"></a>
-<a href="https://play.google.com/store/apps/details?id=dev.shellular.app"><img src="../img/badge-google-play.svg" alt="Get it on Google Play" height="40"></a>
+<a href="https://play.google.com/store/apps/details?id=io.foxbiz.shellular"><img src="../img/badge-google-play.svg" alt="Get it on Google Play" height="40"></a>
 
-## Here's what that means:
+## What it does
+
+You don't move your workflow to your phone. You bring your existing machine as-is — desktop, laptop, Mac Mini, whatever, and access it from iOS, Android, or the web.
 
 - Access your actual local repos (even with uncommitted changes)
 - Run and interact with AI agents like Claude Code, Codex, OpenCode, Pi & GitHub Copilot CLI in a proper UI (not inside a terminal)
@@ -42,3 +40,5 @@ That's it.
 - [Website](https://shellular.dev)
 - [X / Twitter](https://x.com/shellular_dev)
 - [LinkedIn](https://linkedin.com/company/shellular)
+- [App Store](https://apps.apple.com/app/shellular/id6761985327)
+- [Google Play](https://play.google.com/store/apps/details?id=io.foxbiz.shellular)
